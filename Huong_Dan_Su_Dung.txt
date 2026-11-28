@@ -1,0 +1,10 @@
+=== PHẦN MỀM THAY ĐỔI NỀN VIDEO KARAOKE (KAXC) ===
+
+HƯỚNG DẪN KHỞI CHẠY:
+1. Nhấp đúp chuột vào file 'Chay_Video_Editor.bat' để mở ứng dụng.
+2. Nếu máy chưa cài các thư viện bổ sung, chương trình sẽ tự động cài đặt.
+
+YÊU CẦU HỆ THỐNG:
+- Windows 10/11 (64-bit)
+- Python 3.10 trở lên
+- Card đồ họa NVIDIA/AMD/Intel (nếu chọn xuất bằng GPU)
